@@ -1,0 +1,61 @@
+import type { SpeciesRecord } from '../../types';
+
+const data: SpeciesRecord[] = [
+  {
+    commonName: "Common brown centipede", scientificName: "Lithobius forficatus", altNames: ["Stone centipede"],
+    subcategory: "myriapods",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Chilopoda", order: "Lithobiomorpha", family: "Lithobiidae", genus: "Lithobius", species: "forficatus" },
+    overview: "A fast, flattened centipede common under stones, logs and leaf litter across Europe, and introduced to North America.", physical: "Shiny brown, flattened body with 15 pairs of legs and long antennae.", size: "About 3–3.5 cm", weight: null, lifespan: "Can live several years",
+    diet: "Small invertebrates.", dietTypes: ["carnivore"], feeding: "Hunts at night and kills prey with venomous forcipules.", behaviour: "Hides in damp places by day.", reproduction: "Females lay eggs singly in soil.",
+    adaptations: ["Venomous forcipules", "Fast running", "Flattened body"], habitat: "Gardens, woodland and leaf litter.", habitats: ["temperate-forest", "urban"], distribution: "Europe; introduced to North America.", regions: ["europe", "north-america"], nativeTo: ["United Kingdom", "Germany"],
+    ecologicalRole: "A predator of soil invertebrates.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It has 15 leg pairs as an adult.", "It is harmless to humans."], wikipedia: "Lithobius forficatus",
+  },
+  {
+    commonName: "Vietnamese centipede", scientificName: "Scolopendra subspinipes", altNames: ["Chinese red-headed centipede", "Jungle centipede"],
+    subcategory: "myriapods",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Chilopoda", order: "Scolopendromorpha", family: "Scolopendridae", genus: "Scolopendra", species: "subspinipes" },
+    overview: "A large, widespread tropical centipede with a painful bite. It preys on a wide range of animals.", physical: "Red-headed with a dark, segmented body and yellowish legs and 21 pairs of legs.", size: "About 15–20 cm", weight: null, lifespan: null,
+    diet: "Insects, small vertebrates.", dietTypes: ["carnivore"], feeding: "Uses venom claws to kill insects, lizards and rodents.", behaviour: "Nocturnal and fast; shelters under rocks and logs.", reproduction: "Females guard their eggs.",
+    adaptations: ["Venomous forcipules", "Rapid running", "Maternal guarding of eggs"], habitat: "Tropical forests and urban areas.", habitats: ["tropical-forest", "urban"], distribution: "Tropical and subtropical regions worldwide.", regions: ["asia", "oceania", "africa", "central-america", "south-america"], nativeTo: ["Vietnam", "China"],
+    ecologicalRole: "A top invertebrate predator in leaf litter.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It can hunt prey larger than itself.", "Mothers coil around their eggs."], wikipedia: "Scolopendra subspinipes",
+  },
+  {
+    commonName: "Rusty millipede", scientificName: "Trigoniulus corallinus", altNames: ["Rusty millipede"],
+    subcategory: "myriapods",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Diplopoda", order: "Spirobolida", family: "Trigoniulidae", genus: "Trigoniulus", species: "corallinus" },
+    overview: "A banded millipede of Asia that has become widespread in the tropics. It releases defensive chemicals when handled.", physical: "Cylindrical, reddish-brown body with dark bands between the segments.", size: "About 6–8 cm", weight: null, lifespan: null,
+    diet: "Decaying plant matter.", dietTypes: ["detritivore"], feeding: "Feeds on leaf litter and rotting wood.", behaviour: "Curls into a spiral when threatened.", reproduction: "Females lay eggs in the soil.",
+    adaptations: ["Defensive secretions", "Coiling defence", "Armoured exoskeleton"], habitat: "Forests, gardens and leaf litter.", habitats: ["tropical-forest", "urban"], distribution: "Native to South-East Asia; introduced across the tropics.", regions: ["asia", "oceania"], nativeTo: ["Malaysia", "Indonesia"],
+    ecologicalRole: "A decomposer of leaf litter.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["Its secretions can stain skin.", "It is widely introduced in warm regions."], wikipedia: "Trigoniulus corallinus",
+  },
+  {
+    commonName: "Flat-backed millipede", scientificName: "Polydesmus angustus", altNames: [],
+    subcategory: "myriapods",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Diplopoda", order: "Polydesmida", family: "Polydesmidae", genus: "Polydesmus", species: "angustus" },
+    overview: "A small, flattened millipede common in European woodland and gardens. It lives in leaf litter and under logs.", physical: "Brownish, flattened body with side keels (paranota) on each segment.", size: "About 2–2.5 cm", weight: null, lifespan: null,
+    diet: "Decaying plant matter.", dietTypes: ["detritivore"], feeding: "Feeds on rotting leaves and wood.", behaviour: "Moves slowly through leaf litter.", reproduction: "Females lay eggs in a chamber of soil.",
+    adaptations: ["Flat keels along the sides", "Chemical defence", "Burrowing in litter"], habitat: "Woodland, hedgerows and gardens.", habitats: ["temperate-forest", "urban"], distribution: "Europe.", regions: ["europe"], nativeTo: ["United Kingdom", "Germany"],
+    ecologicalRole: "A decomposer of leaf litter.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["Flat-backed millipedes can produce cyanide-based defences.", "It is often found in damp soil."], wikipedia: "Polydesmus angustus",
+  },
+  {
+    commonName: "Striped millipede", scientificName: "Ommatoiulus sabulosus", altNames: [],
+    subcategory: "myriapods",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Diplopoda", order: "Julida", family: "Julidae", genus: "Ommatoiulus", species: "sabulosus" },
+    overview: "A slender millipede of Europe, common in woodlands and dunes. Adults sometimes gather in large numbers.", physical: "Dark brown to black body with a red or orange stripe along the back.", size: "About 3–4.5 cm", weight: null, lifespan: null,
+    diet: "Decaying plants.", dietTypes: ["detritivore"], feeding: "Feeds on leaf litter and decaying vegetation.", behaviour: "Curls into a coil when disturbed.", reproduction: "Females lay eggs in the soil.",
+    adaptations: ["Warning stripe", "Coiling defence", "Chemical secretions"], habitat: "Woodland, heath and sand dunes.", habitats: ["temperate-forest", "scrubland", "coastal"], distribution: "Europe.", regions: ["europe"], nativeTo: ["United Kingdom", "Germany", "Sweden"],
+    ecologicalRole: "A decomposer of plant litter.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It can appear in large autumn migrations.", "Its secretions can stain skin."], wikipedia: "Ommatoiulus sabulosus",
+  },
+];
+
+export default data;

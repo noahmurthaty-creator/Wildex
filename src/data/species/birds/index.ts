@@ -1,0 +1,33 @@
+import type { SpeciesRecord } from '../../types';
+import f_eagles_2 from './eagles-2';
+import f_eagles_3 from './eagles-3';
+import f_eagles_4 from './eagles-4';
+import f_eagles from './eagles';
+import f_flightless_2 from './flightless-2';
+import f_flightless_3 from './flightless-3';
+import f_flightless from './flightless';
+import f_other_birds_2 from './other-birds-2';
+import f_other_birds_3 from './other-birds-3';
+import f_other_birds from './other-birds';
+import f_owls_2 from './owls-2';
+import f_owls_3 from './owls-3';
+import f_owls from './owls';
+import f_parrots_2 from './parrots-2';
+import f_parrots_3 from './parrots-3';
+import f_parrots from './parrots';
+import f_penguins_2 from './penguins-2';
+import f_penguins_3 from './penguins-3';
+import f_penguins from './penguins';
+import f_songbirds_2 from './songbirds-2';
+import f_songbirds_3 from './songbirds-3';
+import f_songbirds from './songbirds';
+import f_vultures_2 from './vultures-2';
+import f_vultures_3 from './vultures-3';
+import f_vultures from './vultures';
+import f_waterbirds_2 from './waterbirds-2';
+import f_waterbirds_3 from './waterbirds-3';
+import f_waterbirds from './waterbirds';
+
+const birds: SpeciesRecord[] = [...f_eagles_2, ...f_eagles_3, ...f_eagles_4, ...f_eagles, ...f_flightless_2, ...f_flightless_3, ...f_flightless, ...f_other_birds_2, ...f_other_birds_3, ...f_other_birds, ...f_owls_2, ...f_owls_3, ...f_owls, ...f_parrots_2, ...f_parrots_3, ...f_parrots, ...f_penguins_2, ...f_penguins_3, ...f_penguins, ...f_songbirds_2, ...f_songbirds_3, ...f_songbirds, ...f_vultures_2, ...f_vultures_3, ...f_vultures, ...f_waterbirds_2, ...f_waterbirds_3, ...f_waterbirds];
+
+export default birds;

@@ -1,0 +1,61 @@
+import type { SpeciesRecord } from '../../types';
+
+const data: SpeciesRecord[] = [
+  {
+    commonName: "Common green darner", scientificName: "Anax junius", altNames: ["Green darner"],
+    subcategory: "insects", subgroup: "dragonflies",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Insecta", order: "Odonata", family: "Aeshnidae", genus: "Anax", species: "junius" },
+    overview: "A large North American dragonfly, one of the few dragonflies that migrates long distances.", physical: "Green thorax, a blue or purplish abdomen in males, and a bullseye marking on the front of the head.", size: "Body about 7–8 cm", weight: null, lifespan: null,
+    diet: "Flying insects.", dietTypes: ["insectivore"], feeding: "Catches insects such as midges, mosquitoes and flies in flight.", behaviour: "Some populations migrate south in autumn and return in spring; males patrol ponds.", reproduction: "Females lay eggs in plant stems in water. Nymphs are aquatic predators.",
+    adaptations: ["Excellent vision", "Strong, agile flight", "Migratory behaviour"], habitat: "Ponds, lakes and marshes.", habitats: ["freshwater", "wetland"], distribution: "North America, Central America and the Caribbean.", regions: ["north-america", "central-america"], nativeTo: ["United States", "Canada", "Mexico"],
+    ecologicalRole: "A predator of insects as nymph and adult.", predators: "Birds, fish and larger dragonflies.", threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It is one of the few dragonflies known to undertake large migrations.", "Nymphs are aquatic predators."], wikipedia: "Common green darner",
+  },
+  {
+    commonName: "Blue-tailed damselfly", scientificName: "Ischnura elegans", altNames: [],
+    subcategory: "insects", subgroup: "dragonflies",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Insecta", order: "Odonata", family: "Coenagrionidae", genus: "Ischnura", species: "elegans" },
+    overview: "A small, common damselfly of Europe and parts of Asia, found around many types of still water.", physical: "Slender black body with a bright blue segment at the tip of the abdomen; females occur in several colour forms.", size: "Body about 3–3.5 cm", weight: null, lifespan: "Adults live a few weeks",
+    diet: "Small flying insects.", dietTypes: ["insectivore"], feeding: "Picks small insects such as aphids and midges from vegetation.", behaviour: "Rests with wings closed along the body; pairs form a mating wheel.", reproduction: "Females lay eggs in plant tissue; nymphs develop in water.",
+    adaptations: ["Slender body for agile flight", "Female colour morphs", "Aquatic nymph stage"], habitat: "Ponds, ditches, canals and slow streams.", habitats: ["freshwater", "wetland", "urban"], distribution: "Europe and parts of Asia and North Africa.", regions: ["europe", "asia", "africa"], nativeTo: ["United Kingdom", "Germany", "France"],
+    ecologicalRole: "A predator of small insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["Females occur in multiple colour forms.", "It tolerates a wide range of pond conditions."], wikipedia: "Blue-tailed damselfly",
+  },
+  {
+    commonName: "Beautiful demoiselle", scientificName: "Calopteryx virgo", altNames: [],
+    subcategory: "insects", subgroup: "dragonflies",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Insecta", order: "Odonata", family: "Calopterygidae", genus: "Calopteryx", species: "virgo" },
+    overview: "A large, metallic damselfly of fast, clean streams in Europe and Asia.", physical: "Males are metallic blue-green with dark blue-brown wings; females are metallic green with brownish wings and a white pseudostigma.", size: "Body about 4.5–5 cm", weight: null, lifespan: null,
+    diet: "Small flying insects.", dietTypes: ["insectivore"], feeding: "Catches small insects over water and streamside vegetation.", behaviour: "Males display with fluttering flight to attract females.", reproduction: "Females lay eggs in submerged plants; nymphs live in flowing water.",
+    adaptations: ["Metallic colouration", "Courtship display flight", "Stream-adapted nymphs"], habitat: "Fast-flowing, unpolluted streams and rivers.", habitats: ["freshwater"], distribution: "Europe and western Asia.", regions: ["europe", "asia"], nativeTo: ["United Kingdom", "Germany", "France"],
+    ecologicalRole: "An indicator of good water quality.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It prefers faster and cleaner water than the banded demoiselle.", "Males flutter their wings in courtship."], wikipedia: "Calopteryx virgo",
+  },
+  {
+    commonName: "Four-spotted chaser", scientificName: "Libellula quadrimaculata", altNames: ["Four-spotted skimmer"],
+    subcategory: "insects", subgroup: "dragonflies",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Insecta", order: "Odonata", family: "Libellulidae", genus: "Libellula", species: "quadrimaculata" },
+    overview: "A medium-sized dragonfly found across the Northern Hemisphere, known for occasional large migratory swarms.", physical: "Golden-brown body with a dark spot at the middle of the leading edge of each wing and dark patches at the wing bases.", size: "Body about 4.2–4.8 cm", weight: null, lifespan: null,
+    diet: "Flying insects.", dietTypes: ["insectivore"], feeding: "Hawks insects from perches near water.", behaviour: "Males defend territories from perches; sometimes forms migratory swarms.", reproduction: "Females lay eggs by dipping the abdomen into water; nymphs are aquatic.",
+    adaptations: ["Wing spots", "Strong flight", "Aquatic nymph"], habitat: "Ponds, lakes, bogs and slow streams.", habitats: ["freshwater", "wetland"], distribution: "Northern Hemisphere: Europe, Asia and North America.", regions: ["europe", "asia", "north-america"], nativeTo: ["United Kingdom", "Russia", "Canada"],
+    ecologicalRole: "A predator of small insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It occurs on both sides of the Atlantic.", "It can form large migrating swarms."], wikipedia: "Four-spotted chaser",
+  },
+  {
+    commonName: "Golden-ringed dragonfly", scientificName: "Cordulegaster boltonii", altNames: [],
+    subcategory: "insects", subgroup: "dragonflies",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Insecta", order: "Odonata", family: "Cordulegastridae", genus: "Cordulegaster", species: "boltonii" },
+    overview: "One of the longest dragonflies of Europe, found around upland streams and heathland.", physical: "Black body with bright yellow rings, green eyes that touch at a point, and in females a long ovipositor.", size: "Body up to about 7.5–8.5 cm", weight: null, lifespan: null,
+    diet: "Flying insects, including wasps and bees.", dietTypes: ["insectivore"], feeding: "Patrols over streams, taking insects in flight.", behaviour: "Males patrol stretches of stream with a slow, low flight.", reproduction: "Females stab eggs into stream sediment; larvae develop over several years.",
+    adaptations: ["Warning-like black and yellow pattern", "Long ovipositor for laying in sediment", "Burrowing larvae"], habitat: "Clean upland streams, moorland and boggy ground.", habitats: ["freshwater", "wetland", "mountain"], distribution: "Western and southern Europe.", regions: ["europe"], nativeTo: ["United Kingdom", "France", "Spain"],
+    ecologicalRole: "A predator of insects as a larva and adult.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It is among the longest dragonflies in Britain.", "Larvae can take several years to mature."], wikipedia: "Golden-ringed dragonfly",
+  },
+];
+
+export default data;

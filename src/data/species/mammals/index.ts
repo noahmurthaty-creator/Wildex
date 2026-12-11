@@ -1,0 +1,36 @@
+import type { SpeciesRecord } from '../../types';
+import f_bats_2 from './bats-2';
+import f_bats_3 from './bats-3';
+import f_bats from './bats';
+import f_bears_2 from './bears-2';
+import f_bears from './bears';
+import f_canines_2 from './canines-2';
+import f_canines_3 from './canines-3';
+import f_canines from './canines';
+import f_felines_2 from './felines-2';
+import f_felines_3 from './felines-3';
+import f_felines_4 from './felines-4';
+import f_felines from './felines';
+import f_hoofed_2 from './hoofed-2';
+import f_hoofed_3 from './hoofed-3';
+import f_hoofed from './hoofed';
+import f_marine_mammals_2 from './marine-mammals-2';
+import f_marine_mammals_3 from './marine-mammals-3';
+import f_marine_mammals from './marine-mammals';
+import f_marsupials_2 from './marsupials-2';
+import f_marsupials_3 from './marsupials-3';
+import f_marsupials from './marsupials';
+import f_other_mammals_2 from './other-mammals-2';
+import f_other_mammals_3 from './other-mammals-3';
+import f_other_mammals from './other-mammals';
+import f_primates_2 from './primates-2';
+import f_primates_3 from './primates-3';
+import f_primates_4 from './primates-4';
+import f_primates from './primates';
+import f_rodents_2 from './rodents-2';
+import f_rodents_3 from './rodents-3';
+import f_rodents from './rodents';
+
+const mammals: SpeciesRecord[] = [...f_bats_2, ...f_bats_3, ...f_bats, ...f_bears_2, ...f_bears, ...f_canines_2, ...f_canines_3, ...f_canines, ...f_felines_2, ...f_felines_3, ...f_felines_4, ...f_felines, ...f_hoofed_2, ...f_hoofed_3, ...f_hoofed, ...f_marine_mammals_2, ...f_marine_mammals_3, ...f_marine_mammals, ...f_marsupials_2, ...f_marsupials_3, ...f_marsupials, ...f_other_mammals_2, ...f_other_mammals_3, ...f_other_mammals, ...f_primates_2, ...f_primates_3, ...f_primates_4, ...f_primates, ...f_rodents_2, ...f_rodents_3, ...f_rodents];
+
+export default mammals;

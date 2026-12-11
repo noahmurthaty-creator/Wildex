@@ -1,0 +1,61 @@
+import type { SpeciesRecord } from '../../types';
+
+const data: SpeciesRecord[] = [
+  {
+    commonName: "Southern black widow", scientificName: "Latrodectus mactans", altNames: [],
+    subcategory: "arachnids", subgroup: "spiders",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Arachnida", order: "Araneae", family: "Theridiidae", genus: "Latrodectus", species: "mactans" },
+    overview: "A venomous cobweb spider of the south-eastern United States. Its bite can cause serious symptoms but is rarely fatal.", physical: "Shiny black body, with a red hourglass marking on the underside of the abdomen in females. Males are smaller and paler.", size: "Females about 8–13 mm body length", weight: null, lifespan: "Females live up to about a year or more",
+    diet: "Insects.", dietTypes: ["insectivore"], feeding: "Traps insects in irregular webs and wraps them in silk before biting.", behaviour: "Shy and nocturnal, hiding in dark corners and rarely bites unless disturbed.", reproduction: "Females lay egg sacs of hundreds of eggs in the web.",
+    adaptations: ["Neurotoxic venom","Strong irregular web","Hourglass warning marking"], habitat: "Woodpiles, sheds, rock crevices and undisturbed sites.", habitats: ["urban","scrubland","temperate-forest"], distribution: "Southeastern United States.", regions: ["north-america"], nativeTo: ["United States"],
+    ecologicalRole: "A predator of insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["The female sometimes eats the male after mating.","Antivenom exists for severe bites."], wikipedia: "Latrodectus mactans",
+  },
+  {
+    commonName: "European garden spider", scientificName: "Araneus diadematus", altNames: ["Cross orbweaver"],
+    subcategory: "arachnids", subgroup: "spiders",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Arachnida", order: "Araneae", family: "Araneidae", genus: "Araneus", species: "diadematus" },
+    overview: "A common orb-weaving spider of Europe and North America, named for the white cross on its back.", physical: "Brown or orange abdomen with a white cross-shaped mark and banded legs.", size: "Females about 1–2 cm", weight: null, lifespan: "About a year",
+    diet: "Flying insects.", dietTypes: ["insectivore"], feeding: "Builds a large orb web in the morning and waits at the hub or in a retreat for prey.", behaviour: "Web is rebuilt often, usually every day.", reproduction: "Females lay yellow egg masses wrapped in silk in autumn and die.",
+    adaptations: ["Sticky orb web","Vibration sensing","Silk wrapping of prey"], habitat: "Gardens, hedges and woodland.", habitats: ["urban","temperate-forest"], distribution: "Europe, introduced in North America.", regions: ["europe","north-america"], nativeTo: ["United Kingdom","Germany"],
+    ecologicalRole: "A predator of flying insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It often rebuilds its web daily.","The cross is made of guanine-based pigments."], wikipedia: "Araneus diadematus",
+  },
+  {
+    commonName: "Raft spider", scientificName: "Dolomedes fimbriatus", altNames: [],
+    subcategory: "arachnids", subgroup: "spiders",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Arachnida", order: "Araneae", family: "Pisauridae", genus: "Dolomedes", species: "fimbriatus" },
+    overview: "A large semi-aquatic spider of European bogs and fens. It can walk on the surface of water and dive.", physical: "Brown spider with a cream or yellow stripe along each side of the body.", size: "Females about 2 cm body length", weight: null, lifespan: "Up to around two years",
+    diet: "Insects, tadpoles and small fish.", dietTypes: ["carnivore"], feeding: "Rests with its legs on the water surface and senses vibrations to find prey.", behaviour: "Can dive and hide under water for some time.", reproduction: "Females carry the egg sac in their jaws and later build a nursery web.",
+    adaptations: ["Water-repellent hairs","Vibration sensing","Ability to dive"], habitat: "Bogs, fens and ponds.", habitats: ["wetland","freshwater"], distribution: "Europe and parts of western Asia.", regions: ["europe","asia"], nativeTo: ["United Kingdom","Germany"],
+    ecologicalRole: "Predator of aquatic invertebrates.", predators: null, threats: "Wetland loss.",
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It can stay underwater for several minutes.","Females carry the egg sac in their jaws."], wikipedia: "Raft spider",
+  },
+  {
+    commonName: "Zebra jumping spider", scientificName: "Salticus scenicus", altNames: ["Zebra spider"],
+    subcategory: "arachnids", subgroup: "spiders",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Arachnida", order: "Araneae", family: "Salticidae", genus: "Salticus", species: "scenicus" },
+    overview: "A small black-and-white jumping spider found on walls and fences in the Northern Hemisphere.", physical: "Black body with white stripes, and large forward-facing eyes.", size: "About 5–7 mm", weight: null, lifespan: "About a year",
+    diet: "Small insects.", dietTypes: ["insectivore"], feeding: "Stalks prey and pounces from a distance, tethered by a silk dragline.", behaviour: "Active in sunshine and turns to watch people.", reproduction: "Females lay eggs in silken retreats.",
+    adaptations: ["Excellent vision","Powerful jumping","Safety dragline"], habitat: "Walls, fences and tree trunks.", habitats: ["urban","temperate-forest"], distribution: "Across Europe, Asia and North America.", regions: ["europe","asia","north-america"], nativeTo: ["United Kingdom","Germany"],
+    ecologicalRole: "A predator of small insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["It does not use a web to catch prey.","It can jump many times its own length."], wikipedia: "Zebra spider",
+  },
+  {
+    commonName: "Brown recluse", scientificName: "Loxosceles reclusa", altNames: ["Fiddleback spider"],
+    subcategory: "arachnids", subgroup: "spiders",
+    taxonomy: { kingdom: 'Animalia', phylum: 'Arthropoda', class: "Arachnida", order: "Araneae", family: "Sicariidae", genus: "Loxosceles", species: "reclusa" },
+    overview: "A venomous spider of the central and southern United States, with a violin-shaped mark on the head. Its bite can cause tissue damage.", physical: "Light to dark brown with six eyes in pairs and a dark violin-shaped mark.", size: "About 6–20 mm", weight: null, lifespan: "Up to several years",
+    diet: "Insects.", dietTypes: ["insectivore"], feeding: "Hunts at night and uses irregular webs as retreats.", behaviour: "Shy and nocturnal, it hides in dark corners.", reproduction: "Females lay egg sacs in silk retreats.",
+    adaptations: ["Necrotic venom","Six eyes","Resilience to starvation"], habitat: "Warm, dry, dark places such as sheds, basements and woodpiles.", habitats: ["urban"], distribution: "Central and southeastern United States.", regions: ["north-america"], nativeTo: ["United States"],
+    ecologicalRole: "A predator of insects.", predators: null, threats: null,
+    conservation: { status: null, trend: null, assessmentYear: null, efforts: null },
+    facts: ["Many bites blamed on it are actually from other causes.","It can survive months without food."], wikipedia: "Brown recluse spider",
+  },
+];
+
+export default data;
